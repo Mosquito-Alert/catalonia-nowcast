@@ -85,7 +85,8 @@
     if (x >= 10) return P.fmtNum(x, 1);
     if (x >= 1) return P.fmtNum(x, 2);
     if (x === 0) return P.fmtNum(0, 0);
-    const digits = Math.min(4, Math.max(2, 1 - Math.floor(Math.log10(x))));
+    // the decimals of the value as rounded: 0.00999 is 0.010, not 0.0100
+    const digits = Math.min(4, Math.max(2, 1 - Math.floor(Math.log10(Number(x.toPrecision(2))))));
     return P.fmtNum(x, digits);
   };
   P.fmtPct = (x, digits = 1) =>
@@ -96,7 +97,7 @@
   P.fmtTop = (measure, x) => (measure === "presence" ? P.fmtPct(x, 0) : P.fmtNum(x, Number.isInteger(x) ? 0 : 1));
 
   // ---- data: the CSV files keep codes as text, days as dates, TRUE/FALSE as booleans, the rest as numbers ----
-  const TEXT_COLS = new Set(["barri", "grid_ID", "district", "run", "started", "outcome", "note", "basis", "name", "muni"]);
+  const TEXT_COLS = new Set(["barri", "grid_ID", "district", "run", "started", "outcome", "note", "basis", "name", "muni", "cell"]);
   function parseRow(r) {
     const o = {};
     for (const k in r) {

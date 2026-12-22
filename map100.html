@@ -3,10 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- While the site is a preview: kept out of search engines (remove with "preview_html" in assets/i18n.js). -->
 <meta name="robots" content="noindex">
 <title>200 m map · Catalonia mosquito nowcast</title>
-<meta name="description" content="Daily estimates of the activity of the tiger mosquito in Catalonia, from the smart-trap model of Barcelona and the weather of Catalonia&#x27;s main urban areas, with maps by municipality and at 200 m.">
+<meta name="description" content="Daily estimates of the activity of the tiger mosquito across Catalonia, from the smart-trap model of Barcelona and the weather of each of Catalonia&#x27;s weather cells, with maps by municipality and at 200 m.">
 <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="assets/portal.css">
 <link rel="stylesheet" href="assets/regions.css">
@@ -27,6 +26,12 @@
       <div class="chart" id="strip"></div>
     </div>
     <p class="note" id="place-note"></p>
+    <div class="chart-block" id="cell-block" hidden>
+      <h3 class="chart-title" id="cell-title"></h3>
+      <p class="sub" id="cell-sub"></p>
+      <div class="legend-inline" id="cell-legend"></div>
+      <div class="chart" id="cell-chart"></div>
+    </div>
   </section>
   <p class="note" id="note"></p>
   <section class="prose" id="what">

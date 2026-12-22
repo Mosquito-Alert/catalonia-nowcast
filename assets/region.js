@@ -6,9 +6,12 @@ window.PORTAL_REGION = {
   "languages": ["en", "ca", "es"],
   "pages": ["index.html", "municipalities.html", "map100.html", "about.html"],
   "measures": ["smart_trap_catch"],
-  "season_measure": null,
+  "season_measure": "smart_trap_catch",
   "inputs": ["weather", "smart_traps"],
   "basemap": "icgc",
   "funding_footer": true,
+  "cells": false,
+  "muni_series": true,
+  "check_trap": true,
   "first_day": "2025-01-01"
 };
