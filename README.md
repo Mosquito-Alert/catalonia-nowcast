@@ -1,20 +1,20 @@
 # Catalonia mosquito nowcast
 
-Daily estimates of the activity of the tiger mosquito (*Aedes albopictus*) in Catalonia, for a typical lowland town,
-and maps of the tiger mosquito by municipality and at 200 m. The site,
+Daily estimates of the activity of the tiger mosquito (*Aedes albopictus*) across Catalonia, for Catalonia as a whole
+and for each of its municipalities, and maps of the tiger mosquito by municipality and at 200 m. The site,
 [labs.mosquitoalert.com/catalonia-nowcast](https://labs.mosquitoalert.com/catalonia-nowcast/), shows them as charts
 and maps, in English, Catalan and Spanish. This repository holds the site's code; every estimate it has published is
 in [Mosquito-Alert/catalonia-nowcast-data](https://github.com/Mosquito-Alert/catalonia-nowcast-data), with a
 description of each file. The site is a preview: it is still being built, and its pages and wording may change.
 
-Only Barcelona's smart traps feed the daily estimates. They come from the smart-trap model that the
-[Barcelona mosquito nowcast](https://labs.mosquitoalert.com/barcelona-nowcast/) fits every morning to Barcelona's
-smart traps, the model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public
-Health Decision-Making* (Palmer et al., submitted), run with one weather series for Catalonia: at each hour, the mean
-of the ERA5-Land weather record over six low-lying urban areas, each with the same weight (Barcelona, the Vallès,
-Girona, Reus, Lleida and Manresa), with the sunrise and sunset of Manresa, near their middle. The changes from day to
-day follow that mean weather; the course of the season and the level are Barcelona's. The curve stands for a typical
-lowland town, not for any one place: inland, as in Lleida, summers are hotter and winters colder than on the coast.
+The estimates come from the smart-trap model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector
+Mosquitoes for Public Health Decision-Making* (Palmer et al., submitted), developed for the
+[Barcelona mosquito nowcast](https://labs.mosquitoalert.com/barcelona-nowcast/). It is fitted every morning to smart
+traps located in Barcelona municipality and Girona province, each trap with the weather of its own place (until
+28 December 2026, to smart traps located in Barcelona municipality only). It is run hour by hour at each ERA5-Land weather cell under Catalonia's built-up areas, with the cell's
+weather record and sunrise and sunset, and the cells are averaged by Catalonia's built-up area in each (from the land
+cover map of the Institut Cartogràfic i Geològic de Catalunya, 2024). The changes from day to day follow Catalonia's
+weather; the course of the season and the level come from the traps, most of them in Barcelona.
 
 The maps by municipality and at 200 m come from another model, built on the reports of Mosquito Alert's participants
 across Catalonia since 2018: the site's pages say what it is.
